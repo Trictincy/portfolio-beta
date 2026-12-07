@@ -1,0 +1,15 @@
+# 生成物
+data/
+*.html
+*.zip
+beta-out/
+beta-board/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统
+.DS_Store
